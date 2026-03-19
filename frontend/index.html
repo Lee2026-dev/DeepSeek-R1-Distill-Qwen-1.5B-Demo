@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepSeek R1 Chat</title>
+    <!-- 引入 Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+    <!-- 引入自定义样式 -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 动态背景层 -->
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- 主体聊天容器 -->
+    <main class="chat-container">
+        <!-- 头部 -->
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="status-dot"></div>
+                <h1>DeepSeek R1 <span class="badge">1.5B</span></h1>
+            </div>
+            <p class="subtitle">Local Distilled Model</p>
+        </header>
+
+        <!-- 聊天信息展示区 -->
+        <section class="messages-area" id="messages-area">
+            <!-- 初始问候消息 -->
+            <div class="message ai-message">
+                <div class="message-avatar">
+                    <img src="https://api.dicebear.com/7.x/bottts/svg?seed=DeepSeek&backgroundColor=transparent" alt="AI">
+                </div>
+                <div class="message-bubble">
+                    <div class="message-content">你好！我是本地运行的 DeepSeek-R1-Distill-Qwen-1.5B。有什么我可以帮你的吗？</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 输入区域 -->
+        <footer class="input-area">
+            <div class="input-wrapper">
+                <textarea 
+                    id="chat-input" 
+                    placeholder="Ask anything..." 
+                    rows="1" 
+                    autofocus
+                ></textarea>
+                <button id="send-button" title="Send message">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+            <div class="footer-text">Powered by PyTorch & Transformers</div>
+        </footer>
+    </main>
+
+    <!-- 引入功能脚本 -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# Models & Weights
+model/
+*.safetensors
+*.bin
+*.pt
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Projects
+1.json
